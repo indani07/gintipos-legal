@@ -35,7 +35,13 @@
       font-weight: 700;
       text-decoration: none;
     }
-    a:hover { background: #e6f6f4; border-color: #0f766e; }
+    a.primary {
+      background: #0f766e;
+      border-color: #0f766e;
+      color: #fff;
+    }
+    a:hover { background: #e6f6f4; border-color: #0f766e; color: #0f524c; }
+    a.primary:hover { background: #0f524c; color: #fff; }
     .meta { margin-top: 20px; font-size: 12px; color: #4b5954; }
   </style>
 </head>
@@ -44,6 +50,7 @@
     <h1>GintiPOS — Legal &amp; Policies</h1>
     <p>Official legal documents for the GintiPOS mobile billing app (<code>com.gintipos.app</code>).</p>
     <div class="links">
+      <a href="https://indani07.github.io/gintipos-web/" class="primary">Visit GintiPOS Website →</a>
       <a href="./privacy-policy.html">Privacy Policy (DPDP Act, 2023)</a>
       <a href="./terms.html">Terms of Service</a>
     </div>
